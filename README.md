@@ -62,77 +62,62 @@ A full-stack banking application with account and transfer workflows, Python-bas
 
 ## Technical toolkit
 
-### Cloud & infrastructure
+### Cloud & Infrastructure
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="36" height="36">&nbsp;
-</p>
+![AWS](https://img.shields.io/badge/AWS-Cloud-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-Systems-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-Automation-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-AWS · Docker · Kubernetes · Linux · Bash<br>
-AWS IAM, EC2, S3, ECR, EKS · Containerization · Linux automation
+### DevOps, Reliability & Security
 
-### Delivery, reliability & security
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-Metrics-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-Dashboards-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-Security-1904DA?style=flat-square&logo=aqua&logoColor=white)
+![CloudWatch](https://img.shields.io/badge/AWS-CloudWatch-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jenkins/jenkins-original.svg" alt="Jenkins" title="Jenkins" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/prometheus/prometheus-original.svg" alt="Prometheus" title="Prometheus" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="36" height="36">&nbsp;
-</p>
+### AI, GenAI & MLOps
 
-GitHub Actions · Jenkins · Prometheus · Grafana<br>
-CI/CD · CloudWatch · Trivy · Secrets management · Rollback planning
+![Python](https://img.shields.io/badge/Python-ML%20%26%20AI-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-Agents-1C3C3C?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20Search-5B3CC4?style=flat-square)
+![MLflow](https://img.shields.io/badge/MLflow-MLOps-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![OR-Tools](https://img.shields.io/badge/OR--Tools-Optimization-4285F4?style=flat-square&logo=google&logoColor=white)
 
-### AI, ML & MLOps
+### Software & Data Engineering
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn" width="36" height="36">&nbsp;
-</p>
-
-Python · PyTorch · scikit-learn<br>
-LLM integration · RAG · LangGraph · ChromaDB · MLflow · Model serving · OR-Tools
-
-### Software & data engineering
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" title="React" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="36" height="36">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36">&nbsp;
-</p>
-
-FastAPI · React · Next.js · TypeScript · Node.js · PostgreSQL · Redis · Git<br>
-REST APIs · SQL · Automated testing · System integration
+![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-UI-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-Web-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-Frontend-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-Cache-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## Certifications & achievements
 
-**Professional certification and selected learning credentials**
-
-<table>
+<table width="100%">
   <tr>
-    <td align="center" width="50%"><a href="assets/credentials/aws_cloud_practitioner.jpg"><img src="assets/credentials/aws_cloud_practitioner.jpg" width="210" alt="AWS Cloud Practitioner certificate, validation number redacted"></a><br><strong>AWS Certified Cloud Practitioner</strong><br><sub>June 2026 – June 2029</sub></td>
-    <td align="center" width="50%"><a href="assets/credentials/cloud_computing.jpg"><img src="assets/credentials/cloud_computing.jpg" width="210" alt="NPTEL Cloud Computing certificate, personal identifiers redacted"></a><br><strong>NPTEL Cloud Computing</strong><br><sub>IIT Kharagpur · Elite · 79% · 2026</sub></td>
+    <td align="center" width="33%"><a href="assets/credentials/aws_cloud_practitioner.jpg"><img src="assets/credentials/aws.svg" width="100%" alt="AWS Certified Cloud Practitioner, June 2026 to June 2029"></a></td>
+    <td align="center" width="33%"><a href="assets/credentials/cloud_computing.jpg"><img src="assets/credentials/nptel.svg" width="100%" alt="NPTEL Cloud Computing, Elite, 79 percent, 2026"></a></td>
+    <td align="center" width="33%"><a href="assets/credentials/generative_ai.jpg"><img src="assets/credentials/google-genai.svg" width="100%" alt="Google Cloud Generative AI learning pathway, 22 skill badges, 45 hours"></a></td>
   </tr>
   <tr>
-    <td align="center" width="50%"><a href="assets/credentials/generative_ai.jpg"><img src="assets/credentials/generative_ai.jpg" width="210" alt="L4G Google Cloud learning completion certificate, QR redacted"></a><br><strong>Generative AI learning pathways</strong><br><sub>L4G / Google Cloud · 45 hours · 22 skill badges · 2026</sub></td>
-    <td align="center" width="50%"><a href="assets/credentials/pwc_launchpad.jpg"><img src="assets/credentials/pwc_launchpad.jpg" width="210" alt="PwC Advisory Launchpad certificate"></a><br><strong>Advisory Launchpad Program</strong><br><sub>PwC AC India · August 2026</sub></td>
+    <td align="center" width="33%"><a href="assets/credentials/pwc_launchpad.jpg"><img src="assets/credentials/pwc.svg" width="100%" alt="PwC Advisory Launchpad program, 2026"></a></td>
+    <td align="center" width="33%"><a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications"><img src="assets/credentials/hackathon.svg" width="100%" alt="Agentic AI Hackathon, seventh place, VFSTR, 2026"></a></td>
+    <td align="center" width="33%"><a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications"><img src="assets/credentials/cambridge.svg" width="100%" alt="Cambridge English Preliminary, CEFR B1, score 141, 2024"></a></td>
   </tr>
 </table>
 
-- **Agentic AI Hackathon** — 7th place, VFSTR, April 2026.
-- **Cambridge English Preliminary** — CEFR B1, overall score 141, 2024.
+Professional certification · Course completions · Competition recognition · English qualification
 
-[Credential portfolio](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications)
+[View all credentials](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications)
 
 ## Education
 
