@@ -32,20 +32,25 @@
 
 ## 📌 About Me
 
-I am a **Cloud & DevOps Engineer** with deep foundations in **Automated CI/CD**, **Containerization**, **Kubernetes Orchestration**, and **Infrastructure as Code (IaC)** — combined with hands-on expertise in **Applied AI/ML and MLOps**.
+I’m a **Computer Science (AI & ML) student** building across **Cloud & DevOps, AI/ML, MLOps, and applied AI engineering**. I focus on taking software from code to deployment, then making it observable and maintainable.
 
-- ☁️ **Cloud & Infrastructure (Primary):** AWS cloud architecture (VPC, EC2, ECS, ECR, S3, ALB), Terraform modular IaC, Docker multi-stage builds, and Kubernetes orchestration with Helm charts.
-- 🔄 **Automation & CI/CD:** Jenkins and GitHub Actions workflows, container builds, security scanning, and Linux bash automation.
-- 📈 **SRE & Observability:** Real-time health monitoring, metric scraping, and dashboarding with Prometheus, Grafana, and AWS CloudWatch.
-- 🤖 **Applied AI & MLOps:** AI-enabled backend and data workflows using Python, FastAPI, and modern ML tooling.
-
-> 🎯 **Open to:** Cloud, DevOps, and software engineering internships and full-time opportunities. Open to onsite and remote roles.
+> **Seeking:** Internship and early-career opportunities in DevOps, Cloud, AI/ML, MLOps, and Forward Deployed Engineering.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### ☁️ Cloud, DevOps & Infrastructure (Primary Focus)
+### Shared Engineering Foundations
+
+**Programming & automation:** Python · Bash · Git / GitHub<br>
+**Systems & integration:** Linux · networking fundamentals · REST APIs · SQL<br>
+**Build & delivery:** Docker · CI/CD · automated testing · infrastructure as code<br>
+**Operations:** cloud fundamentals · logging and metrics · monitoring · security basics · troubleshooting
+
+### Cloud, DevOps & Platform Engineering
+**Cloud operations:** AWS networking · IAM · infrastructure as code · incident response · rollback planning<br>
+**Delivery & reliability:** CI/CD · pipeline security · DevSecOps · scripting · observability
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform_IaC-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -59,7 +64,10 @@ I am a **Cloud & DevOps Engineer** with deep foundations in **Automated CI/CD**,
 ![Bash](https://img.shields.io/badge/Bash_Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 
-### 🤖 Applied AI, MLOps & Backend
+### AI/ML, MLOps & Backend
+**MLOps:** MLflow · model and dataset versioning · training and deployment pipelines · model serving<br>
+**GenAI applications:** LLM integration · RAG · retrieval · vector databases · tool calling · evaluation
+
 ![Python](https://img.shields.io/badge/Python_3.11-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-6366F1?style=flat-square&logo=python&logoColor=white)
@@ -70,6 +78,9 @@ I am a **Cloud & DevOps Engineer** with deep foundations in **Automated CI/CD**,
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![C](https://img.shields.io/badge/C_Language-A8B9CC?style=flat-square&logo=c&logoColor=black)
+
+### Forward Deployed Engineering
+API and system integration · deployment and troubleshooting · technical communication · customer collaboration
 
 ---
 
