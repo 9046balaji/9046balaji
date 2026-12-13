@@ -1,175 +1,88 @@
-<div align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Konda Balaji Rao — Cloud, DevOps, AI and ML" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.svg">
+  <img src="assets/profile-banner-dark.svg" alt="Konda Balaji Rao — Engineering intelligent systems | Cloud and DevOps, AI/ML, MLOps" width="100%">
+</picture>
 
-<div align="center">
-  <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/konda-balaji-rao">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://leetcode.com/u/KBalajiRao/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
-  </a>
-  <a href="https://github.com/9046balaji">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:balajikonda9046@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
+<p align="center">
+  <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/konda-balaji-rao">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/KBalajiRao/">LeetCode</a> &nbsp;·&nbsp;
+  <a href="mailto:balajikonda9046@gmail.com">Email</a>
+</p>
 
-<div align="center">
-  <br/>
-  <img src="https://img.shields.io/badge/Role-Cloud_%26_DevOps_Engineer-2563EB?style=flat-square&logo=googlecloud&logoColor=white" alt="Role" />
-  <img src="https://img.shields.io/badge/Status-Open_to_Roles_%26_Internships-059669?style=flat-square&logo=gitbook&logoColor=white" alt="Status" />
-  <img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Certified" />
-  <img src="https://img.shields.io/badge/Contributions-2%2C000%2B_GitHub-2563EB?style=flat-square&logo=github&logoColor=white" alt="GitHub Contributions" />
-</div>
+## About
 
----
+I am a Computer Science (AI & ML) undergraduate at VFSTR (2023–2027), building software at the intersection of **Cloud & DevOps, AI/ML, and MLOps**. I focus on the full engineering lifecycle: designing applications, automating delivery, integrating AI, and making systems observable and maintainable.
 
-## 📌 About Me
+**Open to:** Internships and early-career roles in Cloud, DevOps, AI Engineering, MLOps and Forward Deployed Engineering.
 
-I’m a **Computer Science (AI & ML) student** building across **Cloud & DevOps, AI/ML, MLOps, and applied AI engineering**. I focus on taking software from code to deployment, then making it observable and maintainable.
-
-> **Seeking:** Internship and early-career opportunities in DevOps, Cloud, AI/ML, MLOps, and Forward Deployed Engineering.
-
----
-
-## 🛠️ Technical Skills
-
-### 1. Shared Foundations
-Python · Git/GitHub · Linux · Bash · SQL · REST APIs · Docker · automated testing · troubleshooting
-
-### 2. Cloud & DevOps
-AWS (networking, IAM, EC2, S3, ECR, EKS) · Kubernetes · CI/CD (GitHub Actions, Jenkins) · observability (Prometheus, Grafana, CloudWatch) · DevSecOps · incident response · rollback planning
-
-### 3. AI/ML
-Python data tooling · scikit-learn · PyTorch · model evaluation · FastAPI
-
-### 4. MLOps & Forward Deployed Engineering
-MLflow · model and dataset versioning · training and deployment pipelines · model serving · API and system integration · deployment ownership · customer communication
-
-### 5. GenAI Applications
-LLM integration · RAG · retrieval · vector databases (ChromaDB) · tool calling · LangGraph · evaluation
-
-### 6. Security
-IAM · secrets management (Vault or cloud services) · pipeline security · Trivy scanning
-
----
-
-## 🚀 Featured Projects
+## Selected engineering projects
 
 ### [VFSTR ACSE Timetable Scheduler](https://github.com/9046balaji/Time-Table)
 
-An academic scheduling platform built to model institutional rules and generate, inspect, and manage timetables.
+An academic scheduling platform that models institutional rules and generates, validates and manages timetables.
 
-**Highlights:** Constraint-based scheduling with OR-Tools CP-SAT · faculty, room, section, and calendar rules · validation and timetable editing · Excel workflows
+- **Engineering:** Constraint-based optimization with OR-Tools CP-SAT; faculty, room, section and calendar rules; validation, editing and Excel workflows.
+- **Stack:** Python · FastAPI · OR-Tools · Next.js · PostgreSQL · Redis · Docker
 
-**Stack:** Python · FastAPI · OR-Tools CP-SAT · Next.js · PostgreSQL · Redis · Docker
-
----
+[Explore repository](https://github.com/9046balaji/Time-Table)
 
 ### [Aura Bank](https://github.com/9046balaji/bank-management-system)
 
-A full-stack banking application with account and transfer workflows, a Python-based risk service, and a containerized development environment.
+A full-stack banking application with account and transfer workflows, risk services and a containerized development environment.
 
-**Highlights:** Ledger and transfer workflows · loan and fraud risk services · CI/CD with Jenkins and GitHub Actions · infrastructure and observability examples
+- **Engineering:** Ledger and transfer workflows; loan and fraud risk services; CI/CD with Jenkins and GitHub Actions; infrastructure and observability examples.
+- **Stack:** React · TypeScript · Node.js · Python · PostgreSQL · Redis · Docker · Jenkins · Kubernetes
 
-**Stack:** React · TypeScript · Node.js · Python · PostgreSQL · Redis · Docker · Jenkins · Kubernetes
+[Explore repository](https://github.com/9046balaji/bank-management-system) · [Architecture case study](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/projects/aura-bank)
 
-[Repository](https://github.com/9046balaji/bank-management-system) · [Architecture case study](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/projects/aura-bank)
+### Additional projects
 
----
+| Project | Engineering focus |
+| :-- | :-- |
+| [Jenkins SSH Remoting](https://github.com/9046balaji/CodeAlpha_JenkinsRemoting) | Dockerized Jenkins controller and SSH build agent for Gradle |
+| [RAG Experiments](https://github.com/9046balaji/Retrieval-Augmented-Generation-RAG-) | Retrieval-augmented generation experiments |
+| [PDF Tools](https://github.com/9046balaji/Pdf-Tools) | Document processing APIs, background tasks and OCR |
+| [Bash Scripting](https://github.com/9046balaji/Bash-Scripting) | Shell scripting utilities and automation exercises |
 
-### Additional work
+## Technical toolkit
 
-- [Jenkins SSH Remoting](https://github.com/9046balaji/CodeAlpha_JenkinsRemoting) — Dockerized Jenkins controller and SSH build agent configured for Gradle.
-- [RAG experiments](https://github.com/9046balaji/Retrieval-Augmented-Generation-RAG-) — Retrieval-augmented generation project.
-- [PDF Tools](https://github.com/9046balaji/Pdf-Tools) — Document processing APIs, background tasks, and OCR.
-- [Bash Scripting](https://github.com/9046balaji/Bash-Scripting) — Shell scripting exercises and utility scripts.
+| Domain | Technologies and practices |
+| :-- | :-- |
+| **Software engineering** | Python, SQL, REST APIs, FastAPI, Git, Linux, Bash, automated testing |
+| **Cloud & DevOps** | AWS (IAM, EC2, S3, ECR, EKS), Docker, Kubernetes, GitHub Actions, Jenkins |
+| **Reliability & security** | Prometheus, Grafana, CloudWatch, Trivy, secrets management, rollback planning |
+| **AI & ML** | scikit-learn, PyTorch, model evaluation, LLM integration, RAG, ChromaDB, LangGraph, tool calling |
+| **MLOps & deployment** | MLflow, model and dataset versioning, training pipelines, model serving, system integration |
 
----
+## Certifications & achievements
 
-## 📜 Certifications & Achievements
+| Credential | Issuer / recognition | Year |
+| :-- | :-- | :-- |
+| AWS Certified Cloud Practitioner | AWS · valid through June 2029 | 2026 |
+| Cloud Computing — Elite (79%) | NPTEL / IIT Kharagpur | 2026 |
+| Generative AI learning pathways (45 hours, 22 skill badges) | L4G / Google Cloud learning on Google Skills | 2026 |
+| Advisory Launchpad Program | PwC AC India · program completion | 2026 |
+| Agentic AI Hackathon — 7th place | VFSTR · Agentic AI Club | 2026 |
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications">
-          <img src="certificates/aws_cloud_practitioner.jpg" width="180" alt="AWS Certified Cloud Practitioner certificate" /><br/><br/>
-          <b>AWS Certified Cloud Practitioner</b><br/>
-          <small>Amazon Web Services · 2024</small>
-        </a>
-      </td>
-      <td align="center" width="33%">
-        <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications">
-          <img src="certificates/pwc_launchpad.jpg" width="180" alt="PwC Launchpad certificate" /><br/><br/>
-          <b>PwC Launchpad Certification</b><br/>
-          <small>PricewaterhouseCoopers (PwC) · 2024</small>
-        </a>
-      </td>
-      <td align="center" width="33%">
-        <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications">
-          <img src="https://raw.githubusercontent.com/9046balaji/portfolio/main/public/certificates/generative_ai_certificate.webp" width="180" alt="Generative AI Certification" /><br/><br/>
-          <b>Generative AI Specialization</b><br/>
-          <small>DeepLearning.AI / Industry · 2024</small>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="33%">
-        <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications">
-          <img src="https://raw.githubusercontent.com/9046balaji/portfolio/main/public/certificates/agentic%20ai%20hackthon%20team.webp" width="180" alt="Agentic AI Hackathon Award" /><br/><br/>
-          <b>Agentic AI Hackathon (Winner)</b><br/>
-          <small>Collaborative AI Solution Delivery · 2026</small>
-        </a>
-      </td>
-      <td align="center" width="33%">
-        <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications">
-          <img src="https://raw.githubusercontent.com/9046balaji/portfolio/main/public/certificates/Ml-neurothon.webp" width="180" alt="ML Neurothon" /><br/><br/>
-          <b>ML Neurothon Award</b><br/>
-          <small>Neural Network Optimization · 2026</small>
-        </a>
-      </td>
-      <td align="center" width="33%">
-        <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications">
-          <img src="https://raw.githubusercontent.com/9046balaji/portfolio/main/public/certificates/hacker%20rank%20leaderboard.webp" width="180" alt="HackerRank Leaderboard" /><br/><br/>
-          <b>HackerRank Coding Leaderboard</b><br/>
-          <small>Competitive Coding Distinction · 2026</small>
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+[Credential portfolio](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications)
 
----
+<details>
+<summary>Additional qualification</summary>
 
-## 🎓 Education
+- Cambridge English Preliminary English Test — CEFR B1, overall score 141 (2024).
 
-- **B.Tech in Computer Science and Engineering (AI & ML)**  
-  *Vignan's Foundation for Science, Technology and Research (VFSTR)* | **2023 – 2027**  
-  - **Academic Score:** CGPA: 7.4  
-  - **Key Coursework:** Operating Systems, Distributed Cloud Computing, Computer Networks, Database Management Systems, System Design, Linux Internals.
-- **Intermediate (Class XII — MPC)**  
-  *Sri Chaitanya Junior College* | **2021 – 2023** — **9.54 CGPA (95.4%)**
-- **Secondary School Certificate (Class X - SSC)**  
-  *Z.P. High School* | **2019 – 2021** — **9.58 CGPA (95.8%)**
+</details>
 
----
+## Education
 
----
+**B.Tech — Computer Science and Engineering (AI & ML)**<br>
+Vignan’s Foundation for Science, Technology and Research (VFSTR) · 2023–2027<br>
+CGPA: 7.4/10
 
-## 📬 Contact & Connect
+## Connect
 
-I am open to **internships and full-time opportunities** in cloud, DevOps, and software engineering:
+Based in Andhra Pradesh, India · Open to remote opportunities and relocation.
 
-- 🌐 **Live Portfolio:** [portfolio-sable-tau-b7ysjwnjns.vercel.app](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/)
-- 💼 **LinkedIn:** [linkedin.com/in/konda-balaji-rao](https://www.linkedin.com/in/konda-balaji-rao/)
-- 📧 **Work Email:** [balajikonda9046@gmail.com](mailto:balajikonda9046@gmail.com)
-- 📞 **Phone:** [+91 83096 36226](tel:+918309636226)
-- 💻 **LeetCode:** [leetcode.com/u/KBalajiRao](https://leetcode.com/u/KBalajiRao/)
-- 📍 **Location:** Andhra Pradesh, India (Open to Remote & Immediate Relocation)
+[Portfolio](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/) · [LinkedIn](https://linkedin.com/in/konda-balaji-rao) · [Email](mailto:balajikonda9046@gmail.com)
