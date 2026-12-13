@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,50:3b82f6,100:1a1a2e&height=220&section=header&text=Konda%20Balaji%20Rao&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20AI%2FML%20Systems&descAlignY=58" width="100%" alt="Konda Balaji Rao Banner" />
+  <img src="assets/profile-banner.svg" width="100%" alt="Konda Balaji Rao — Cloud, DevOps, AI and ML" />
 </div>
 
 <div align="center">
