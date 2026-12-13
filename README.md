@@ -113,14 +113,14 @@ A full-stack banking application with account and transfer workflows, a Python-b
     <tr>
       <td align="center" width="33%">
         <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications">
-          <img src="https://raw.githubusercontent.com/9046balaji/portfolio/main/public/certificates/aws-certified-cloud-practitioner%20(1).png" width="180" alt="AWS Certified Cloud Practitioner" /><br/><br/>
+          <img src="certificates/aws_cloud_practitioner.jpg" width="180" alt="AWS Certified Cloud Practitioner certificate" /><br/><br/>
           <b>AWS Certified Cloud Practitioner</b><br/>
           <small>Amazon Web Services · 2024</small>
         </a>
       </td>
       <td align="center" width="33%">
         <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications">
-          <img src="https://raw.githubusercontent.com/9046balaji/portfolio/main/public/certificates/PWC_Lanchpad_page-0001.jpg" width="180" alt="PwC Launchpad Certification" /><br/><br/>
+          <img src="certificates/pwc_launchpad.jpg" width="180" alt="PwC Launchpad certificate" /><br/><br/>
           <b>PwC Launchpad Certification</b><br/>
           <small>PricewaterhouseCoopers (PwC) · 2024</small>
         </a>
