@@ -174,26 +174,6 @@ A full-stack banking application with account and transfer workflows, a Python-b
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=9046balaji&show_icons=true&hide_border=true&bg_color=0b0f19&title_color=3b82f6&text_color=e2e8f0&icon_color=06b6d4&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=9046balaji&layout=compact&hide_border=true&bg_color=0b0f19&title_color=3b82f6&text_color=e2e8f0" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=9046balaji&theme=dark&hide_border=true&background=0b0f19&ring=3b82f6&fire=06b6d4&currStreakLabel=3b82f6&sideLabels=e2e8f0&dates=94a3b8" alt="Streak Stats" />
-</div>
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/9046balaji/9046balaji/output/github-snake-dark.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/9046balaji/9046balaji/output/github-snake.svg" width="95%" />
-  </picture>
-</div>
-
 ---
 
 ## 📬 Contact & Connect
