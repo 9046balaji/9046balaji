@@ -40,47 +40,23 @@ I’m a **Computer Science (AI & ML) student** building across **Cloud & DevOps,
 
 ## 🛠️ Technical Skills
 
-### Shared Engineering Foundations
+### 1. Shared Foundations
+Python · Git/GitHub · Linux · Bash · SQL · REST APIs · Docker · automated testing · troubleshooting
 
-**Programming & automation:** Python · Bash · Git / GitHub<br>
-**Systems & integration:** Linux · networking fundamentals · REST APIs · SQL<br>
-**Build & delivery:** Docker · CI/CD · automated testing · infrastructure as code<br>
-**Operations:** cloud fundamentals · logging and metrics · monitoring · security basics · troubleshooting
+### 2. Cloud & DevOps
+AWS (networking, IAM, EC2, S3, ECR, EKS) · Kubernetes · CI/CD (GitHub Actions, Jenkins) · observability (Prometheus, Grafana, CloudWatch) · DevSecOps · incident response · rollback planning
 
-### Cloud, DevOps & Platform Engineering
-**Cloud operations:** AWS networking · IAM · infrastructure as code · incident response · rollback planning<br>
-**Delivery & reliability:** CI/CD · pipeline security · DevSecOps · scripting · observability
+### 3. AI/ML
+Python data tooling · scikit-learn · PyTorch · model evaluation · FastAPI
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform_IaC-844FBA?style=flat-square&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm_Charts-0F1689?style=flat-square&logo=helm&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins_CI%2FCD-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_Sysadmin-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash_Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+### 4. MLOps & Forward Deployed Engineering
+MLflow · model and dataset versioning · training and deployment pipelines · model serving · API and system integration · deployment ownership · customer communication
 
-### AI/ML, MLOps & Backend
-**MLOps:** MLflow · model and dataset versioning · training and deployment pipelines · model serving<br>
-**GenAI applications:** LLM integration · RAG · retrieval · vector databases · tool calling · evaluation
+### 5. GenAI Applications
+LLM integration · RAG · retrieval · vector databases (ChromaDB) · tool calling · LangGraph · evaluation
 
-![Python](https://img.shields.io/badge/Python_3.11-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-6366F1?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-0284C7?style=flat-square&logo=onnx&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-D946EF?style=flat-square&logo=database&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_16-336791?style=flat-square&logo=postgresql&logoColor=white)
-![C](https://img.shields.io/badge/C_Language-A8B9CC?style=flat-square&logo=c&logoColor=black)
-
-### Forward Deployed Engineering
-API and system integration · deployment and troubleshooting · technical communication · customer collaboration
+### 6. Security
+IAM · secrets management (Vault or cloud services) · pipeline security · Trivy scanning
 
 ---
 
@@ -102,7 +78,7 @@ A full-stack banking application with account and transfer workflows, a Python-b
 
 **Highlights:** Ledger and transfer workflows · loan and fraud risk services · CI/CD with Jenkins and GitHub Actions · infrastructure and observability examples
 
-**Stack:** React · TypeScript · Node.js · Python · PostgreSQL · Redis · Docker · Jenkins · Terraform · Kubernetes
+**Stack:** React · TypeScript · Node.js · Python · PostgreSQL · Redis · Docker · Jenkins · Kubernetes
 
 [Repository](https://github.com/9046balaji/bank-management-system) · [Architecture case study](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/projects/aura-bank)
 
