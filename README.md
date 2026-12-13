@@ -23,10 +23,9 @@
 <div align="center">
   <br/>
   <img src="https://img.shields.io/badge/Role-Cloud_%26_DevOps_Engineer-2563EB?style=flat-square&logo=googlecloud&logoColor=white" alt="Role" />
-  <img src="https://img.shields.io/badge/Status-Open_to_Full--Time_Roles_%26_Internships-059669?style=flat-square&logo=gitbook&logoColor=white" alt="Status" />
+  <img src="https://img.shields.io/badge/Status-Open_to_Roles_%26_Internships-059669?style=flat-square&logo=gitbook&logoColor=white" alt="Status" />
   <img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Certified" />
   <img src="https://img.shields.io/badge/Contributions-2%2C000%2B_GitHub-2563EB?style=flat-square&logo=github&logoColor=white" alt="GitHub Contributions" />
-  <img src="https://img.shields.io/badge/Availability-Immediate_Joiner-7C3AED?style=flat-square" alt="Immediate Joiner" />
 </div>
 
 ---
@@ -36,11 +35,11 @@
 I am a **Cloud & DevOps Engineer** with deep foundations in **Automated CI/CD**, **Containerization**, **Kubernetes Orchestration**, and **Infrastructure as Code (IaC)** — combined with hands-on expertise in **Applied AI/ML and MLOps**.
 
 - ☁️ **Cloud & Infrastructure (Primary):** AWS cloud architecture (VPC, EC2, ECS, ECR, S3, ALB), Terraform modular IaC, Docker multi-stage builds, and Kubernetes orchestration with Helm charts.
-- 🔄 **Automation & CI/CD:** Enterprise 7-stage Jenkins pipelines with Trivy security auditing, GitHub Actions workflows, and Linux bash automation.
+- 🔄 **Automation & CI/CD:** Jenkins and GitHub Actions workflows, container builds, security scanning, and Linux bash automation.
 - 📈 **SRE & Observability:** Real-time health monitoring, metric scraping, and dashboarding with Prometheus, Grafana, and AWS CloudWatch.
-- 🤖 **Applied AI & MLOps:** Production-ready multi-agent architectures using LangGraph, FastAPI, Redis, ChromaDB, and MedGemma.
+- 🤖 **Applied AI & MLOps:** AI-enabled backend and data workflows using Python, FastAPI, and modern ML tooling.
 
-> 🎯 **Open to:** **Full-Time Cloud & DevOps Engineer roles** and **Semester Internships** (Immediate Joiner · Open to onsite & remote).
+> 🎯 **Open to:** Cloud, DevOps, and software engineering internships and full-time opportunities. Open to onsite and remote roles.
 
 ---
 
@@ -52,7 +51,7 @@ I am a **Cloud & DevOps Engineer** with deep foundations in **Automated CI/CD**,
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm_Charts-0F1689?style=flat-square&logo=helm&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins_7--Stage-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins_CI%2FCD-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
@@ -76,56 +75,38 @@ I am a **Cloud & DevOps Engineer** with deep foundations in **Automated CI/CD**,
 
 ## 🚀 Featured Projects
 
-### 🏆 1. [Aura Bank — Cloud-Native Financial Platform](https://github.com/9046balaji/Docker)
-> **MAIN DEVOPS FLAGSHIP PROJECT**  
-> Enterprise full-stack digital banking platform deployed with automated 7-stage CI/CD pipelines, modular Terraform IaC, and Kubernetes Helm orchestration.
+### [VFSTR ACSE Timetable Scheduler](https://github.com/9046balaji/Time-Table)
 
-* 🛠️ **7-Stage Jenkins Pipeline:** Automated Git checkout → Linting → Unit Tests → Multi-Stage Docker Build → Trivy Security Scanning → Push to Registry → Automated Helm Deployment.
-* ☁️ **Terraform AWS Infrastructure:** Modular HCL provisioning AWS VPC, public & private subnets, Internet Gateway, NAT Gateway, Application Load Balancer (ALB), and S3 remote state backend with DynamoDB locking.
-* ☸️ **Kubernetes & Helm Architecture:** 11 production Helm charts managing Deployments, ClusterIP & NodePort Services, Ingress routing, ConfigMaps, Secrets, and Persistent Volumes.
-* 📊 **Observability & SRE:** Real-time host and container metric collection using Prometheus and interactive Grafana dashboards.
-* **Tech Stack:** Docker, Kubernetes, Helm, Jenkins, Terraform, AWS, React 19, Node.js, PostgreSQL 16, Redis.
-* 🔗 **[GitHub Repository](https://github.com/9046balaji/Docker)** • **[Architecture Case Study](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/projects/aura-bank)**
+An academic scheduling platform built to model institutional rules and generate, inspect, and manage timetables.
+
+**Highlights:** Constraint-based scheduling with OR-Tools CP-SAT · faculty, room, section, and calendar rules · validation and timetable editing · Excel workflows
+
+**Stack:** Python · FastAPI · OR-Tools CP-SAT · Next.js · PostgreSQL · Redis · Docker
 
 ---
 
-### 🧠 2. [HeartGuard AI — Clinical Multi-Agent Diagnostic Platform](https://github.com/9046balaji/Heart)
-> **MAIN AI/ML & MLOps FLAGSHIP PROJECT**  
-> Clinical-grade healthcare AI diagnostic platform powered by autonomous multi-agent reasoning, medical RAG, and containerized microservices.
+### [Aura Bank](https://github.com/9046balaji/bank-management-system)
 
-* 🤖 **10 LangGraph Autonomous Agents:** Coordinated agent network covering ESI emergency triage, cardiac risk estimation, lab evaluation, drug-drug interaction alerts, and medical literature synthesis.
-* ⚡ **Production Scale & Performance:** 55,000+ lines of Python code, 220+ modules, and 50+ asynchronous FastAPI REST endpoints operating with sub-80ms P95 latency.
-* 🐳 **Containerized MLOps:** Fully Dockerized multi-container setup with Redis caching, ChromaDB vector store, and MedGemma clinical language model.
-* 🛡️ **Healthcare Compliance:** HIPAA-compliant architecture with automated PII de-identification and explainable AI clinical reasoning citations.
-* **Tech Stack:** Python 3.11, FastAPI, LangGraph, MedGemma, ChromaDB, Redis, Docker, PostgreSQL.
-* 🔗 **[GitHub Repository](https://github.com/9046balaji/Heart)** • **[Architecture Case Study](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/projects/heartguard-ai)**
+A full-stack banking application with account and transfer workflows, a Python-based risk service, and a containerized development environment.
 
----
+**Highlights:** Ledger and transfer workflows · loan and fraud risk services · CI/CD with Jenkins and GitHub Actions · infrastructure and observability examples
 
-### 📸 3. [Smart Attendance System — Edge AI & Anti-Spoofing](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#projects)
-> **EDGE AI & COMPUTER VISION**  
-> Real-time biometric attendance platform with zero-cloud-dependency edge computer vision inference.
+**Stack:** React · TypeScript · Node.js · Python · PostgreSQL · Redis · Docker · Jenkins · Terraform · Kubernetes
 
-* ⚡ **High-Speed Inference:** Real-time 30+ FPS face detection and embedding extraction using ONNX Runtime on edge CPU hardware.
-* 🛡️ **Anti-Spoofing Protection:** Texture gradient analysis and blink/liveness detection to prevent 2D photo and screen spoofing.
-* 📊 **Automated Logging:** Automated attendance exports with Redis queue deduplication and SQLite/PostgreSQL persistence.
-* **Tech Stack:** Python, OpenCV, ONNX Runtime, FastAPI, Redis, Streamlit.
-* 🔗 **[Explore in Portfolio](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#projects)**
+[Repository](https://github.com/9046balaji/bank-management-system) · [Architecture case study](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/projects/aura-bank)
 
 ---
 
-### 📄 4. [PDF Tools Suite — Document Processing Pipeline](https://github.com/9046balaji/Pdf-Tools)
-> **AUTOMATION & DATA PROCESSING**  
-> High-throughput asynchronous document extraction, optical character recognition (OCR), and manipulation pipeline.
+### Additional work
 
-* ⚡ **Batch Processing:** Multi-threaded asynchronous parsing of scanned receipts, forms, and enterprise PDFs.
-* 🔍 **OCR Engine:** Tesseract OCR text layer extraction, AES document encryption, and automated watermark stamping.
-* **Tech Stack:** Python, PyPDF2, Tesseract OCR, Streamlit, Docker.
-* 🔗 **[GitHub Repository](https://github.com/9046balaji/Pdf-Tools)** • **[Architecture Case Study](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/projects/pdf-tools)**
+- [Jenkins SSH Remoting](https://github.com/9046balaji/CodeAlpha_JenkinsRemoting) — Dockerized Jenkins controller and SSH build agent configured for Gradle.
+- [RAG experiments](https://github.com/9046balaji/Retrieval-Augmented-Generation-RAG-) — Retrieval-augmented generation project.
+- [PDF Tools](https://github.com/9046balaji/Pdf-Tools) — Document processing APIs, background tasks, and OCR.
+- [Bash Scripting](https://github.com/9046balaji/Bash-Scripting) — Shell scripting exercises and utility scripts.
 
 ---
 
-## 📜 Verified Certifications & Credentials
+## 📜 Certifications & Achievements
 
 <div align="center">
   <table>
@@ -217,7 +198,7 @@ I am a **Cloud & DevOps Engineer** with deep foundations in **Automated CI/CD**,
 
 ## 📬 Contact & Connect
 
-I am actively interviewing and open to **Full-Time Cloud & DevOps Engineer roles** and **Semester Internships** (Immediate Joiner):
+I am open to **internships and full-time opportunities** in cloud, DevOps, and software engineering:
 
 - 🌐 **Live Portfolio:** [portfolio-sable-tau-b7ysjwnjns.vercel.app](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/)
 - 💼 **LinkedIn:** [linkedin.com/in/konda-balaji-rao](https://www.linkedin.com/in/konda-balaji-rao/)
