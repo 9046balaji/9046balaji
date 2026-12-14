@@ -62,92 +62,43 @@ A full-stack banking application with account and transfer workflows, Python-bas
 
 ## Engineering fundamentals
 
-Operating Systems · Computer Networks · DBMS · Data Structures & Algorithms · Distributed Systems · System Design · Software Engineering · Cybersecurity · Mathematics & Statistics · Computer Architecture
+Operating Systems · Computer Networks · DBMS · Data Structures & Algorithms · System Design · Distributed Systems · Security · Computer Architecture · Software Engineering · Mathematics & Statistics
 
-## Technical toolkit
-
-### 🖥️ Programming, Systems & Software Engineering
-
-<p>
-  <kbd><img src="https://skillicons.dev/icons?i=py&theme=dark" width="16" height="16" alt="" /> Python</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="16" height="16" alt="" /> Bash</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="16" height="16" alt="" /> Linux</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/ubuntu/E95420" width="16" height="16" alt="" /> Ubuntu</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=windows&theme=dark" width="16" height="16" alt="" /> Windows Server</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=git&theme=dark" width="16" height="16" alt="" /> Git</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="16" height="16" alt="" /> FastAPI</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="16" height="16" alt="" /> PostgreSQL</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="16" height="16" alt="" /> Redis</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/nginx/009639" width="16" height="16" alt="" /> Nginx</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/apachekafka/FFFFFF" width="16" height="16" alt="" /> Kafka</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/pytest/0A9EDC" width="16" height="16" alt="" /> Pytest</kbd>
-</p>
-
-### 🌐 Networking & Troubleshooting
-
-<p>
-  <kbd>Computer Networks</kbd>
-  <kbd>Networking Fundamentals</kbd>
-  <kbd>Connectivity Troubleshooting</kbd>
-</p>
-
-### ☁️ Cloud, DevOps & Infrastructure
-
-<p>
-  <kbd><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="16" height="16" alt="" /> AWS</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="16" height="16" alt="" /> Docker</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" width="16" height="16" alt="" /> Kubernetes</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="16" height="16" alt="" /> GitHub Actions</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=jenkins&theme=dark" width="16" height="16" alt="" /> Jenkins</kbd>
-</p>
-
-### 🛡️ Observability, Security & Quality
-
-<p>
-  <kbd><img src="https://skillicons.dev/icons?i=prometheus&theme=dark" width="16" height="16" alt="" /> Prometheus</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="16" height="16" alt="" /> Grafana</kbd>
-  <kbd><img src="https://awsfundamentals.com/assets/aws-icons/Arch_Amazon-CloudWatch_64.svg" width="16" height="16" alt="" /> CloudWatch</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/trivy/1904DA" width="16" height="16" alt="" /> Trivy</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/vault/FFEC6E" width="16" height="16" alt="" /> Vault</kbd>
-  <kbd><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/sonarqube.svg" width="16" height="16" alt="" /> SonarQube</kbd>
-</p>
-
-### 🧠 AI & Machine Learning
-
-<p>
-  <kbd><img src="https://cdn.simpleicons.org/numpy/013243" width="16" height="16" alt="" /> NumPy</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/pandas/150458" width="16" height="16" alt="" /> pandas</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="16" height="16" alt="" /> scikit-learn</kbd>
-  <kbd><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="16" height="16" alt="" /> PyTorch</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="16" height="16" alt="" /> Hugging Face</kbd>
-  <kbd><img src="https://raw.githubusercontent.com/or-tools/logo/main/orLogo.svg" width="16" height="16" alt="" /> OR-Tools</kbd>
-</p>
-
-### ✨ Generative & Agentic AI
-
-<p>
-  <kbd><img src="https://cdn.simpleicons.org/langchain/FFFFFF" width="16" height="16" alt="" /> LangChain</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/langgraph/399989" width="16" height="16" alt="" /> LangGraph</kbd>
-  <kbd><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/openai.svg" width="16" height="16" alt="" /> OpenAI</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="16" height="16" alt="" /> Gemini</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="16" height="16" alt="" /> Ollama</kbd>
-  <kbd><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/chroma.svg" width="16" height="16" alt="" /> ChromaDB</kbd>
-  <kbd>FAISS</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/modelcontextprotocol/FFFFFF" width="16" height="16" alt="" /> MCP</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/pydantic/E92063" width="16" height="16" alt="" /> Pydantic</kbd>
-</p>
-
-### ⚙️ MLOps & LLMOps
-
-<p>
-  <kbd><img src="https://cdn.simpleicons.org/mlflow/0194E2" width="16" height="16" alt="" /> MLflow</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/dvc/13ADC7" width="16" height="16" alt="" /> DVC</kbd>
-  <kbd><img src="https://cdn.simpleicons.org/vllm/00A3E0" width="16" height="16" alt="" /> vLLM</kbd>
-</p>
-
-## Engineering practices
+### Engineering practices
 
 CI/CD · GitOps · IaC · Microservices · REST APIs · RAG · Agentic AI · Model Evaluation · Model Serving · Observability · Automated Testing · Troubleshooting · Incident Management
+
+## Technical Toolkit
+
+### Programming, Systems & Software Engineering
+
+<p>
+  <img src="assets/toolkit/badges/python.png" height="48" align="middle" alt="Python" /> <img src="assets/toolkit/badges/bash.png" height="48" align="middle" alt="Bash" /> <img src="assets/toolkit/badges/linux.png" height="48" align="middle" alt="Linux" /> <img src="assets/toolkit/badges/ubuntu.png" height="48" align="middle" alt="Ubuntu" /> <img src="assets/toolkit/badges/windows-server.png" height="48" align="middle" alt="Windows Server" /> <img src="assets/toolkit/badges/git.png" height="48" align="middle" alt="Git" /> <img src="assets/toolkit/badges/fastapi.png" height="48" align="middle" alt="FastAPI" /> <img src="assets/toolkit/badges/postgresql.png" height="48" align="middle" alt="PostgreSQL" /> <img src="assets/toolkit/badges/redis.png" height="48" align="middle" alt="Redis" /> <img src="assets/toolkit/badges/nginx.png" height="48" align="middle" alt="Nginx" /> <img src="assets/toolkit/badges/kafka.png" height="48" align="middle" alt="Kafka" /> <img src="assets/toolkit/badges/pytest.png" height="48" align="middle" alt="Pytest" />
+</p>
+
+### Cloud, DevOps & Infrastructure
+
+<p>
+  <img src="assets/toolkit/badges/aws.png" height="48" align="middle" alt="AWS" /> <img src="assets/toolkit/badges/docker.png" height="48" align="middle" alt="Docker" /> <img src="assets/toolkit/badges/kubernetes.png" height="48" align="middle" alt="Kubernetes" /> <img src="assets/toolkit/badges/github-actions.png" height="48" align="middle" alt="GitHub Actions" /> <img src="assets/toolkit/badges/jenkins.png" height="48" align="middle" alt="Jenkins" />
+</p>
+
+### Observability, Security & Quality
+
+<p>
+  <img src="assets/toolkit/badges/prometheus.png" height="48" align="middle" alt="Prometheus" /> <img src="assets/toolkit/badges/grafana.png" height="48" align="middle" alt="Grafana" /> <img src="assets/toolkit/badges/cloudwatch.png" height="48" align="middle" alt="CloudWatch" /> <img src="assets/toolkit/badges/trivy.png" height="48" align="middle" alt="Trivy" /> <img src="assets/toolkit/badges/vault.png" height="48" align="middle" alt="Vault" /> <img src="assets/toolkit/badges/sonarqube.png" height="48" align="middle" alt="SonarQube" />
+</p>
+
+### AI/ML & Agentic AI
+
+<p>
+  <img src="assets/toolkit/badges/numpy.png" height="48" align="middle" alt="NumPy" /> <img src="assets/toolkit/badges/pandas.png" height="48" align="middle" alt="pandas" /> <img src="assets/toolkit/badges/scikit-learn.png" height="48" align="middle" alt="scikit-learn" /> <img src="assets/toolkit/badges/pytorch.png" height="48" align="middle" alt="PyTorch" /> <img src="assets/toolkit/badges/hugging-face.png" height="48" align="middle" alt="Hugging Face" /> <img src="assets/toolkit/badges/or-tools.png" height="48" align="middle" alt="OR-Tools" /> <img src="assets/toolkit/badges/langchain.png" height="48" align="middle" alt="LangChain" /> <img src="assets/toolkit/badges/langgraph.png" height="48" align="middle" alt="LangGraph" /> <img src="assets/toolkit/badges/openai.png" height="48" align="middle" alt="OpenAI" /> <img src="assets/toolkit/badges/gemini.png" height="48" align="middle" alt="Gemini" /> <img src="assets/toolkit/badges/ollama.png" height="48" align="middle" alt="Ollama" /> <img src="assets/toolkit/badges/mcp.png" height="48" align="middle" alt="MCP" /> <img src="assets/toolkit/badges/pydantic.png" height="48" align="middle" alt="Pydantic" />
+</p>
+
+### MLOps, LLMOps & Retrieval
+
+<p>
+  <img src="assets/toolkit/badges/mlflow.png" height="48" align="middle" alt="MLflow" /> <img src="assets/toolkit/badges/dvc.png" height="48" align="middle" alt="DVC" /> <img src="assets/toolkit/badges/vllm.png" height="48" align="middle" alt="vLLM" /> <img src="assets/toolkit/badges/chromadb.png" height="48" align="middle" alt="ChromaDB" /> <img src="assets/toolkit/badges/faiss.png" height="48" align="middle" alt="FAISS" />
+</p>
 
 ## Certifications & achievements
 
