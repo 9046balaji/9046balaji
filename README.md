@@ -94,27 +94,27 @@ A full-stack banking application with account and transfer workflows, Python-bas
 
 ## Certifications & achievements
 
-<table width="100%" border="1" cellpadding="14" cellspacing="8">
+<table width="100%" border="0" cellpadding="0" cellspacing="8">
   <tr>
-    <td align="center" width="33%">
-      <a href="assets/credentials/aws_cloud_practitioner.jpg"><img src="assets/credential-logos/aws-tile.png" width="96" height="96" alt="AWS Certified Cloud Practitioner badge" /><br/><br/><strong>AWS Cloud Practitioner</strong><br/><sub>2026–2029</sub></a>
+    <td align="center">
+      <a href="assets/credentials/aws_cloud_practitioner.jpg"><img src="assets/credential-cards/aws.png" width="280" height="205" alt="AWS Cloud Practitioner, 2026–2029" /></a>
     </td>
-    <td align="center" width="33%">
-      <a href="assets/credentials/cloud_computing.jpg"><img src="assets/credential-logos/nptel-tile.png" width="96" height="96" alt="NPTEL emblem" /><br/><br/><strong>NPTEL Cloud Computing</strong><br/><sub>Elite · 79%</sub></a>
+    <td align="center">
+      <a href="assets/credentials/cloud_computing.jpg"><img src="assets/credential-cards/nptel.png" width="280" height="205" alt="NPTEL Cloud Computing, Elite, 79 percent" /></a>
     </td>
-    <td align="center" width="33%">
-      <a href="assets/credentials/generative_ai.jpg"><img src="assets/credential-logos/google-cloud-tile.png" width="96" height="96" alt="Google Cloud logo" /><br/><br/><strong>Generative AI Learning</strong><br/><sub>22 skill badges · 45 hours</sub></a>
+    <td align="center">
+      <a href="assets/credentials/generative_ai.jpg"><img src="assets/credential-cards/google-cloud.png" width="280" height="205" alt="Google Cloud Generative AI learning, 22 skill badges, 45 hours" /></a>
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
-      <a href="assets/credentials/pwc_launchpad.jpg"><img src="assets/credential-logos/pwc-tile.png" width="96" height="96" alt="PwC logo" /><br/><br/><strong>Advisory Launchpad</strong><br/><sub>PwC AC India · 2026</sub></a>
+    <td align="center">
+      <a href="assets/credentials/pwc_launchpad.jpg"><img src="assets/credential-cards/pwc.png" width="280" height="205" alt="PwC Advisory Launchpad, 2026" /></a>
     </td>
-    <td align="center" width="33%">
-      <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications"><img src="assets/credential-logos/trophy-tile.png" width="96" height="96" alt="Hackathon trophy" /><br/><br/><strong>Agentic AI Hackathon</strong><br/><sub>VFSTR · 7th place · 2026</sub></a>
+    <td align="center">
+      <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications"><img src="assets/credential-cards/hackathon.png" width="280" height="205" alt="Agentic AI Hackathon at VFSTR, seventh place, 2026" /></a>
     </td>
-    <td align="center" width="33%">
-      <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications"><img src="assets/credential-logos/cambridge-tile.png" width="96" height="96" alt="Cambridge Assessment English shield" /><br/><br/><strong>Cambridge English</strong><br/><sub>CEFR B1 · Score 141 · 2024</sub></a>
+    <td align="center">
+      <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications"><img src="assets/credential-cards/cambridge.png" width="280" height="205" alt="Cambridge English, CEFR B1, score 141, 2024" /></a>
     </td>
   </tr>
 </table>
