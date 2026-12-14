@@ -64,41 +64,33 @@ A full-stack banking application with account and transfer workflows, Python-bas
 
 ### Cloud & Infrastructure
 
-![AWS](https://img.shields.io/badge/AWS-Cloud-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-Systems-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-Automation-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,bash&theme=dark" height="48" alt="AWS, Docker, Kubernetes, Linux, Bash" />
+</p>
 
 ### DevOps, Reliability & Security
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-Metrics-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-Dashboards-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Trivy](https://img.shields.io/badge/Trivy-Security-1904DA?style=flat-square&logo=aqua&logoColor=white)
-![CloudWatch](https://img.shields.io/badge/AWS-CloudWatch-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,prometheus,grafana&theme=dark" height="48" alt="GitHub Actions, Jenkins, Prometheus, Grafana" />
+  <img src="https://cdn.simpleicons.org/trivy/1904DA" height="44" width="48" alt="Trivy" title="Trivy" />
+  <img src="https://awsfundamentals.com/assets/aws-icons/Arch_Amazon-CloudWatch_64.svg" height="48" width="48" alt="CloudWatch" title="Amazon CloudWatch" />
+</p>
 
 ### AI, GenAI & MLOps
 
-![Python](https://img.shields.io/badge/Python-ML%20%26%20AI-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-Agents-1C3C3C?style=flat-square)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20Search-5B3CC4?style=flat-square)
-![MLflow](https://img.shields.io/badge/MLflow-MLOps-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![OR-Tools](https://img.shields.io/badge/OR--Tools-Optimization-4285F4?style=flat-square&logo=google&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn&theme=dark" height="48" alt="Python, PyTorch, scikit-learn" />
+  <img src="https://cdn.simpleicons.org/langgraph/399989" height="44" width="48" alt="LangGraph" title="LangGraph" />
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/chroma.svg" height="44" width="48" alt="ChromaDB" title="ChromaDB" />
+  <img src="https://cdn.simpleicons.org/mlflow/0194E2" height="44" width="48" alt="MLflow" title="MLflow" />
+  <img src="https://raw.githubusercontent.com/or-tools/logo/main/orLogo.svg" height="44" width="48" alt="OR-Tools" title="Google OR-Tools" />
+</p>
 
 ### Software & Data Engineering
 
-![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-UI-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-Web-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-Frontend-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-Cache-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,ts,nodejs,postgres,redis,git&theme=dark" height="48" alt="FastAPI, React, Next.js, TypeScript, Node.js, PostgreSQL, Redis, Git" />
+</p>
 
 ## Certifications & achievements
 
