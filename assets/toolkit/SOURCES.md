@@ -25,7 +25,6 @@ The toolkit uses transparent SVG artwork stored locally in `logos/`. The README 
 | Trivy | https://cdn.simpleicons.org/trivy/1904DA |
 | Vault | https://cdn.simpleicons.org/vault/FFEC6E |
 | SonarQube | https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/sonarqube.svg |
-| Pytest | https://cdn.simpleicons.org/pytest/0A9EDC |
 | NumPy | https://cdn.simpleicons.org/numpy/013243 |
 | pandas | https://cdn.simpleicons.org/pandas/150458 |
 | scikit-learn | https://cdn.simpleicons.org/scikitlearn/F7931E |
@@ -35,7 +34,6 @@ The toolkit uses transparent SVG artwork stored locally in `logos/`. The README 
 | LangChain | https://cdn.simpleicons.org/langchain/1C3C3C |
 | LangGraph | https://cdn.simpleicons.org/langgraph/399989 |
 | OpenAI | https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/openai.svg |
-| Gemini | https://cdn.simpleicons.org/googlegemini/8E75B2 |
 | Ollama | https://cdn.simpleicons.org/ollama/000000 |
 | MCP | https://cdn.simpleicons.org/modelcontextprotocol/000000 |
 | Pydantic | https://cdn.simpleicons.org/pydantic/E92063 |

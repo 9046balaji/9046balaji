@@ -105,7 +105,6 @@ CI/CD · GitOps · IaC · Microservices · REST APIs · RAG · Agentic AI · Mod
   <img src="assets/toolkit/entries/trivy-light.svg#gh-light-mode-only" width="120" height="72" alt="Trivy" /> <img src="assets/toolkit/entries/trivy-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Trivy" />
   <img src="assets/toolkit/entries/vault-light.svg#gh-light-mode-only" width="120" height="72" alt="Vault" /> <img src="assets/toolkit/entries/vault-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Vault" />
   <img src="assets/toolkit/entries/sonarqube-light.svg#gh-light-mode-only" width="120" height="72" alt="SonarQube" /> <img src="assets/toolkit/entries/sonarqube-dark.svg#gh-dark-mode-only" width="120" height="72" alt="SonarQube" />
-  <img src="assets/toolkit/entries/pytest-light.svg#gh-light-mode-only" width="120" height="72" alt="Pytest" /> <img src="assets/toolkit/entries/pytest-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Pytest" />
 </p>
 
 ### AI/ML & Agentic AI
@@ -120,7 +119,6 @@ CI/CD · GitOps · IaC · Microservices · REST APIs · RAG · Agentic AI · Mod
   <img src="assets/toolkit/entries/langchain-light.svg#gh-light-mode-only" width="120" height="72" alt="LangChain" /> <img src="assets/toolkit/entries/langchain-dark.svg#gh-dark-mode-only" width="120" height="72" alt="LangChain" />
   <img src="assets/toolkit/entries/langgraph-light.svg#gh-light-mode-only" width="120" height="72" alt="LangGraph" /> <img src="assets/toolkit/entries/langgraph-dark.svg#gh-dark-mode-only" width="120" height="72" alt="LangGraph" />
   <img src="assets/toolkit/entries/openai-light.svg#gh-light-mode-only" width="120" height="72" alt="OpenAI" /> <img src="assets/toolkit/entries/openai-dark.svg#gh-dark-mode-only" width="120" height="72" alt="OpenAI" />
-  <img src="assets/toolkit/entries/gemini-light.svg#gh-light-mode-only" width="120" height="72" alt="Gemini" /> <img src="assets/toolkit/entries/gemini-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Gemini" />
   <img src="assets/toolkit/entries/ollama-light.svg#gh-light-mode-only" width="120" height="72" alt="Ollama" /> <img src="assets/toolkit/entries/ollama-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Ollama" />
   <img src="assets/toolkit/entries/mcp-light.svg#gh-light-mode-only" width="120" height="72" alt="MCP" /> <img src="assets/toolkit/entries/mcp-dark.svg#gh-dark-mode-only" width="120" height="72" alt="MCP" />
   <img src="assets/toolkit/entries/pydantic-light.svg#gh-light-mode-only" width="120" height="72" alt="Pydantic" /> <img src="assets/toolkit/entries/pydantic-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Pydantic" />
