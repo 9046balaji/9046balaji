@@ -60,57 +60,24 @@ A full-stack banking application with account and transfer workflows, Python-bas
 
 </details>
 
+## Engineering fundamentals
+
+Operating systems · DBMS · Networking · Data structures & algorithms · Computer architecture
+
 ## Technical toolkit
 
-### Cloud & Infrastructure
-
-<table>
-  <tr>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" alt="AWS" /><br/><sub><b>AWS</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" alt="Docker" /><br/><sub><b>Docker</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" width="48" alt="Kubernetes" /><br/><sub><b>Kubernetes</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" alt="Linux" /><br/><sub><b>Linux</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" alt="Bash" /><br/><sub><b>Bash</b></sub></td>
-  </tr>
-</table>
-
-### DevOps, Reliability & Security
-
-<table>
-  <tr>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="48" alt="GitHub Actions" /><br/><sub><b>GitHub Actions</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=jenkins&theme=dark" width="48" alt="Jenkins" /><br/><sub><b>Jenkins</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=prometheus&theme=dark" width="48" alt="Prometheus" /><br/><sub><b>Prometheus</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="48" alt="Grafana" /><br/><sub><b>Grafana</b></sub></td>
-    <td align="center" width="100"><img src="https://cdn.simpleicons.org/trivy/1904DA" width="48" alt="Trivy" title="Trivy" /><br/><sub><b>Trivy</b></sub></td>
-    <td align="center" width="100"><img src="https://awsfundamentals.com/assets/aws-icons/Arch_Amazon-CloudWatch_64.svg" width="48" alt="CloudWatch" title="Amazon CloudWatch" /><br/><sub><b>CloudWatch</b></sub></td>
-  </tr>
-</table>
-
-### AI, GenAI & MLOps
-
-<table>
-  <tr>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" alt="Python" /><br/><sub><b>Python</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="48" alt="PyTorch" /><br/><sub><b>PyTorch</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="48" alt="scikit-learn" /><br/><sub><b>scikit-learn</b></sub></td>
-    <td align="center" width="100"><img src="https://cdn.simpleicons.org/langgraph/399989" width="48" alt="LangGraph" title="LangGraph" /><br/><sub><b>LangGraph</b></sub></td>
-    <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/chroma.svg" width="48" alt="ChromaDB" title="ChromaDB" /><br/><sub><b>ChromaDB</b></sub></td>
-    <td align="center" width="100"><img src="https://cdn.simpleicons.org/mlflow/0194E2" width="48" alt="MLflow" title="MLflow" /><br/><sub><b>MLflow</b></sub></td>
-    <td align="center" width="100"><img src="https://raw.githubusercontent.com/or-tools/logo/main/orLogo.svg" width="48" alt="OR-Tools" title="Google OR-Tools" /><br/><sub><b>OR-Tools</b></sub></td>
-  </tr>
-</table>
-
-### Software & Data Engineering
-
-<table>
-  <tr>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" alt="FastAPI" /><br/><sub><b>FastAPI</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" alt="PostgreSQL" /><br/><sub><b>PostgreSQL</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="48" alt="Redis" /><br/><sub><b>Redis</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git" /><br/><sub><b>Git</b></sub></td>
-  </tr>
-</table>
+| Category | Technologies |
+| --- | --- |
+| Programming & scripting | Python, Bash |
+| Cloud & infrastructure | AWS, Docker, Kubernetes |
+| CI/CD | GitHub Actions, Jenkins |
+| Operating systems & administration | Linux, Ubuntu, Windows Server |
+| Networking & troubleshooting | Networking fundamentals, connectivity troubleshooting |
+| Observability & security | Prometheus, Grafana, CloudWatch, Trivy, Vault, SonarQube |
+| AI & machine learning | NumPy, pandas, scikit-learn, PyTorch, Hugging Face, OR-Tools |
+| Generative & agentic AI | LangChain, LangGraph, OpenAI, Gemini, Ollama, ChromaDB, FAISS, MCP, Pydantic |
+| MLOps & LLMOps | MLflow, DVC, vLLM |
+| Software & data engineering | FastAPI, PostgreSQL, Redis, Nginx, Kafka, Pytest, Git |
 
 ## Certifications & achievements
 
