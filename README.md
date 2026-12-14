@@ -164,7 +164,13 @@ CI/CD · GitOps · IaC · Microservices · REST APIs · RAG · Agentic AI · Mod
 ## Education
 
 **B.Tech — Computer Science and Engineering (AI & ML)**<br>
-Vignan's Foundation for Science, Technology and Research (VFSTR) · 2023–2027
+Vignan's Foundation for Science, Technology and Research (VFSTR) · 2023–2027 · CGPA: 7.50
+
+**Intermediate**<br>
+Sri Chaitanya Junior College · 2018–2020 · CGPA: 9.54
+
+**SSC**<br>
+Z.P. High School · 2018 · CGPA: 9.58
 
 ## Connect
 
