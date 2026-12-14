@@ -2,5 +2,5 @@
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4875 4875" x="40" y="0" width="40" height="40">
     <path fill="#0078d4" d="M0 0h2311v2310H0zm2564 0h2311v2310H2564zM0 2564h2311v2311H0zm2564 0h2311v2311H2564" />
   </svg>
-  <text x="60" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" fill="#24292f">Windows Server</text>
+  <text x="60" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" fill="#6B7280">Windows Server</text>
 </svg>

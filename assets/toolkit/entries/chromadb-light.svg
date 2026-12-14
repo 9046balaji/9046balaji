@@ -9,5 +9,5 @@
     <path d="m 170.66679,81.919964 c 0,45.243426 -38.20536,81.919196 -85.333713,81.919196 V 81.919964 Z M 85.333205,81.919836 C 85.333205,36.676791 123.53819,8.9599821e-5 170.66679,8.9599821e-5 V 81.919836 Z" fill="#ff6446" id="path2" />
   </g>
 </svg>
-  <text x="60" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" fill="#24292f">ChromaDB</text>
+  <text x="60" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="500" fill="#6B7280">ChromaDB</text>
 </svg>
