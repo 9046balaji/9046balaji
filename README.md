@@ -62,7 +62,7 @@ A full-stack banking application with account and transfer workflows, Python-bas
 
 ## Engineering fundamentals
 
-Operating Systems · Computer Networks · DBMS · Data Structures & Algorithms · System Design · Distributed Systems · Security · Computer Architecture · Software Engineering · Mathematics & Statistics
+Operating Systems · Computer Networks · DBMS · Data Structures & Algorithms · System Design · Distributed Systems · Security · Computer Architecture · Software Engineering
 
 ### Engineering practices
 
