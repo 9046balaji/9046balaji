@@ -62,22 +62,92 @@ A full-stack banking application with account and transfer workflows, Python-bas
 
 ## Engineering fundamentals
 
-Operating systems · DBMS · Networking · Data structures & algorithms · Computer architecture
+Operating Systems · Computer Networks · DBMS · Data Structures & Algorithms · Distributed Systems · System Design · Software Engineering · Cybersecurity · Mathematics & Statistics · Computer Architecture
 
 ## Technical toolkit
 
-| Category | Technologies |
-| --- | --- |
-| Programming & scripting | Python, Bash |
-| Cloud & infrastructure | AWS, Docker, Kubernetes |
-| CI/CD | GitHub Actions, Jenkins |
-| Operating systems & administration | Linux, Ubuntu, Windows Server |
-| Networking & troubleshooting | Networking fundamentals, connectivity troubleshooting |
-| Observability & security | Prometheus, Grafana, CloudWatch, Trivy, Vault, SonarQube |
-| AI & machine learning | NumPy, pandas, scikit-learn, PyTorch, Hugging Face, OR-Tools |
-| Generative & agentic AI | LangChain, LangGraph, OpenAI, Gemini, Ollama, ChromaDB, FAISS, MCP, Pydantic |
-| MLOps & LLMOps | MLflow, DVC, vLLM |
-| Software & data engineering | FastAPI, PostgreSQL, Redis, Nginx, Kafka, Pytest, Git |
+### 🖥️ Programming, Systems & Software Engineering
+
+<p>
+  <kbd><img src="https://skillicons.dev/icons?i=py&theme=dark" width="16" height="16" alt="" /> Python</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=bash&theme=dark" width="16" height="16" alt="" /> Bash</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="16" height="16" alt="" /> Linux</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/ubuntu/E95420" width="16" height="16" alt="" /> Ubuntu</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=windows&theme=dark" width="16" height="16" alt="" /> Windows Server</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=git&theme=dark" width="16" height="16" alt="" /> Git</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="16" height="16" alt="" /> FastAPI</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="16" height="16" alt="" /> PostgreSQL</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="16" height="16" alt="" /> Redis</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/nginx/009639" width="16" height="16" alt="" /> Nginx</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/apachekafka/FFFFFF" width="16" height="16" alt="" /> Kafka</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/pytest/0A9EDC" width="16" height="16" alt="" /> Pytest</kbd>
+</p>
+
+### 🌐 Networking & Troubleshooting
+
+<p>
+  <kbd>Computer Networks</kbd>
+  <kbd>Networking Fundamentals</kbd>
+  <kbd>Connectivity Troubleshooting</kbd>
+</p>
+
+### ☁️ Cloud, DevOps & Infrastructure
+
+<p>
+  <kbd><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="16" height="16" alt="" /> AWS</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="16" height="16" alt="" /> Docker</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" width="16" height="16" alt="" /> Kubernetes</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=githubactions&theme=dark" width="16" height="16" alt="" /> GitHub Actions</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=jenkins&theme=dark" width="16" height="16" alt="" /> Jenkins</kbd>
+</p>
+
+### 🛡️ Observability, Security & Quality
+
+<p>
+  <kbd><img src="https://skillicons.dev/icons?i=prometheus&theme=dark" width="16" height="16" alt="" /> Prometheus</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=grafana&theme=dark" width="16" height="16" alt="" /> Grafana</kbd>
+  <kbd><img src="https://awsfundamentals.com/assets/aws-icons/Arch_Amazon-CloudWatch_64.svg" width="16" height="16" alt="" /> CloudWatch</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/trivy/1904DA" width="16" height="16" alt="" /> Trivy</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/vault/FFEC6E" width="16" height="16" alt="" /> Vault</kbd>
+  <kbd><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/sonarqube.svg" width="16" height="16" alt="" /> SonarQube</kbd>
+</p>
+
+### 🧠 AI & Machine Learning
+
+<p>
+  <kbd><img src="https://cdn.simpleicons.org/numpy/013243" width="16" height="16" alt="" /> NumPy</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/pandas/150458" width="16" height="16" alt="" /> pandas</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" width="16" height="16" alt="" /> scikit-learn</kbd>
+  <kbd><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" width="16" height="16" alt="" /> PyTorch</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="16" height="16" alt="" /> Hugging Face</kbd>
+  <kbd><img src="https://raw.githubusercontent.com/or-tools/logo/main/orLogo.svg" width="16" height="16" alt="" /> OR-Tools</kbd>
+</p>
+
+### ✨ Generative & Agentic AI
+
+<p>
+  <kbd><img src="https://cdn.simpleicons.org/langchain/FFFFFF" width="16" height="16" alt="" /> LangChain</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/langgraph/399989" width="16" height="16" alt="" /> LangGraph</kbd>
+  <kbd><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/openai.svg" width="16" height="16" alt="" /> OpenAI</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="16" height="16" alt="" /> Gemini</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="16" height="16" alt="" /> Ollama</kbd>
+  <kbd><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/chroma.svg" width="16" height="16" alt="" /> ChromaDB</kbd>
+  <kbd>FAISS</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/modelcontextprotocol/FFFFFF" width="16" height="16" alt="" /> MCP</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/pydantic/E92063" width="16" height="16" alt="" /> Pydantic</kbd>
+</p>
+
+### ⚙️ MLOps & LLMOps
+
+<p>
+  <kbd><img src="https://cdn.simpleicons.org/mlflow/0194E2" width="16" height="16" alt="" /> MLflow</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/dvc/13ADC7" width="16" height="16" alt="" /> DVC</kbd>
+  <kbd><img src="https://cdn.simpleicons.org/vllm/00A3E0" width="16" height="16" alt="" /> vLLM</kbd>
+</p>
+
+## Engineering practices
+
+CI/CD · GitOps · IaC · Microservices · REST APIs · RAG · Agentic AI · Model Evaluation · Model Serving · Observability · Automated Testing · Troubleshooting · Incident Management
 
 ## Certifications & achievements
 
