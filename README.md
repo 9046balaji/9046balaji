@@ -136,27 +136,33 @@ CI/CD · GitOps · IaC · Microservices · REST APIs · RAG · Agentic AI · Mod
 
 ## Certifications & achievements
 
-<table width="100%" border="0" cellpadding="0" cellspacing="8">
+<table width="100%" border="0" cellpadding="6" cellspacing="0">
   <tr>
-    <td align="center">
-      <a href="assets/credentials/aws_cloud_practitioner.jpg"><img src="assets/credential-cards/aws.png" width="280" height="205" alt="AWS Cloud Practitioner, 2026–2029" /></a>
+    <td align="center" width="33%">
+      <a href="assets/credentials/aws_cloud_practitioner.jpg"><img src="assets/credential-logos/aws-tile.png" width="76" height="76" alt="AWS Certified Cloud Practitioner logo" /><br /><strong>AWS Cloud Practitioner</strong></a><br />
+      <sub>2026–2029</sub>
     </td>
-    <td align="center">
-      <a href="assets/credentials/cloud_computing.jpg"><img src="assets/credential-cards/nptel.png" width="280" height="205" alt="NPTEL Cloud Computing, Elite, 79 percent" /></a>
+    <td align="center" width="33%">
+      <a href="assets/credentials/cloud_computing.jpg"><img src="assets/credential-logos/nptel-tile.png" width="76" height="76" alt="NPTEL logo" /><br /><strong>NPTEL Cloud Computing</strong></a><br />
+      <sub>Elite · 79%</sub>
     </td>
-    <td align="center">
-      <a href="assets/credentials/generative_ai.jpg"><img src="assets/credential-cards/google-cloud.png" width="280" height="205" alt="Google Cloud Generative AI learning, 22 skill badges, 45 hours" /></a>
+    <td align="center" width="33%">
+      <a href="assets/credentials/generative_ai.jpg"><img src="assets/credential-logos/google-cloud-tile.png" width="76" height="76" alt="Google Cloud logo" /><br /><strong>Generative AI Learning</strong></a><br />
+      <sub>22 skill badges · 45 hours</sub>
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <a href="assets/credentials/pwc_launchpad.jpg"><img src="assets/credential-cards/pwc.png" width="280" height="205" alt="PwC Advisory Launchpad, 2026" /></a>
+    <td align="center" width="33%">
+      <a href="assets/credentials/pwc_launchpad.jpg"><img src="assets/credential-logos/pwc-tile.png" width="76" height="76" alt="PwC logo" /><br /><strong>Advisory Launchpad</strong></a><br />
+      <sub>PwC AC India · 2026</sub>
     </td>
-    <td align="center">
-      <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications"><img src="assets/credential-cards/hackathon.png" width="280" height="205" alt="Agentic AI Hackathon at VFSTR, seventh place, 2026" /></a>
+    <td align="center" width="33%">
+      <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications"><img src="assets/credential-logos/trophy-tile.png" width="76" height="76" alt="Trophy" /><br /><strong>Agentic AI Hackathon</strong></a><br />
+      <sub>VFSTR · 7th place · 2026</sub>
     </td>
-    <td align="center">
-      <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications"><img src="assets/credential-cards/cambridge.png" width="280" height="205" alt="Cambridge English, CEFR B1, score 141, 2024" /></a>
+    <td align="center" width="33%">
+      <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications"><img src="assets/credential-logos/cambridge-tile.png" width="76" height="76" alt="Cambridge English crest" /><br /><strong>Cambridge English</strong></a><br />
+      <sub>CEFR B1 · Score 141 · 2024</sub>
     </td>
   </tr>
 </table>
