@@ -73,65 +73,65 @@ CI/CD · GitOps · IaC · Microservices · REST APIs · RAG · Agentic AI · Mod
 ### Programming, Systems & Software Engineering
 
 <p align="center">
-  <img src="assets/toolkit/entries/python-light.svg#gh-light-mode-only" width="120" height="72" alt="Python" /> <img src="assets/toolkit/entries/python-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Python" />
-  <img src="assets/toolkit/entries/bash-light.svg#gh-light-mode-only" width="120" height="72" alt="Bash" /> <img src="assets/toolkit/entries/bash-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Bash" />
-  <img src="assets/toolkit/entries/linux-light.svg#gh-light-mode-only" width="120" height="72" alt="Linux" /> <img src="assets/toolkit/entries/linux-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Linux" />
-  <img src="assets/toolkit/entries/ubuntu-light.svg#gh-light-mode-only" width="120" height="72" alt="Ubuntu" /> <img src="assets/toolkit/entries/ubuntu-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Ubuntu" />
-  <img src="assets/toolkit/entries/windows-server-light.svg#gh-light-mode-only" width="120" height="72" alt="Windows Server" /> <img src="assets/toolkit/entries/windows-server-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Windows Server" />
-  <img src="assets/toolkit/entries/git-light.svg#gh-light-mode-only" width="120" height="72" alt="Git" /> <img src="assets/toolkit/entries/git-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Git" />
-  <img src="assets/toolkit/entries/fastapi-light.svg#gh-light-mode-only" width="120" height="72" alt="FastAPI" /> <img src="assets/toolkit/entries/fastapi-dark.svg#gh-dark-mode-only" width="120" height="72" alt="FastAPI" />
-  <img src="assets/toolkit/entries/postgresql-light.svg#gh-light-mode-only" width="120" height="72" alt="PostgreSQL" /> <img src="assets/toolkit/entries/postgresql-dark.svg#gh-dark-mode-only" width="120" height="72" alt="PostgreSQL" />
-  <img src="assets/toolkit/entries/redis-light.svg#gh-light-mode-only" width="120" height="72" alt="Redis" /> <img src="assets/toolkit/entries/redis-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Redis" />
-  <img src="assets/toolkit/entries/nginx-light.svg#gh-light-mode-only" width="120" height="72" alt="Nginx" /> <img src="assets/toolkit/entries/nginx-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Nginx" />
-  <img src="assets/toolkit/entries/kafka-light.svg#gh-light-mode-only" width="120" height="72" alt="Kafka" /> <img src="assets/toolkit/entries/kafka-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Kafka" />
+  <img src="assets/toolkit/entries/python-light.svg#gh-light-mode-only" width="108" height="65" alt="Python" /> <img src="assets/toolkit/entries/python-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Python" />
+  <img src="assets/toolkit/entries/bash-light.svg#gh-light-mode-only" width="108" height="65" alt="Bash" /> <img src="assets/toolkit/entries/bash-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Bash" />
+  <img src="assets/toolkit/entries/linux-light.svg#gh-light-mode-only" width="108" height="65" alt="Linux" /> <img src="assets/toolkit/entries/linux-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Linux" />
+  <img src="assets/toolkit/entries/ubuntu-light.svg#gh-light-mode-only" width="108" height="65" alt="Ubuntu" /> <img src="assets/toolkit/entries/ubuntu-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Ubuntu" />
+  <img src="assets/toolkit/entries/windows-server-light.svg#gh-light-mode-only" width="108" height="65" alt="Windows Server" /> <img src="assets/toolkit/entries/windows-server-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Windows Server" />
+  <img src="assets/toolkit/entries/git-light.svg#gh-light-mode-only" width="108" height="65" alt="Git" /> <img src="assets/toolkit/entries/git-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Git" />
+  <img src="assets/toolkit/entries/fastapi-light.svg#gh-light-mode-only" width="108" height="65" alt="FastAPI" /> <img src="assets/toolkit/entries/fastapi-dark.svg#gh-dark-mode-only" width="108" height="65" alt="FastAPI" />
+  <img src="assets/toolkit/entries/postgresql-light.svg#gh-light-mode-only" width="108" height="65" alt="PostgreSQL" /> <img src="assets/toolkit/entries/postgresql-dark.svg#gh-dark-mode-only" width="108" height="65" alt="PostgreSQL" />
+  <img src="assets/toolkit/entries/redis-light.svg#gh-light-mode-only" width="108" height="65" alt="Redis" /> <img src="assets/toolkit/entries/redis-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Redis" />
+  <img src="assets/toolkit/entries/nginx-light.svg#gh-light-mode-only" width="108" height="65" alt="Nginx" /> <img src="assets/toolkit/entries/nginx-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Nginx" />
+  <img src="assets/toolkit/entries/kafka-light.svg#gh-light-mode-only" width="108" height="65" alt="Kafka" /> <img src="assets/toolkit/entries/kafka-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Kafka" />
 </p>
 
 ### Cloud, DevOps & Infrastructure
 
 <p align="center">
-  <img src="assets/toolkit/entries/aws-light.svg#gh-light-mode-only" width="120" height="72" alt="AWS" /> <img src="assets/toolkit/entries/aws-dark.svg#gh-dark-mode-only" width="120" height="72" alt="AWS" />
-  <img src="assets/toolkit/entries/docker-light.svg#gh-light-mode-only" width="120" height="72" alt="Docker" /> <img src="assets/toolkit/entries/docker-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Docker" />
-  <img src="assets/toolkit/entries/kubernetes-light.svg#gh-light-mode-only" width="120" height="72" alt="Kubernetes" /> <img src="assets/toolkit/entries/kubernetes-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Kubernetes" />
-  <img src="assets/toolkit/entries/github-actions-light.svg#gh-light-mode-only" width="120" height="72" alt="GitHub Actions" /> <img src="assets/toolkit/entries/github-actions-dark.svg#gh-dark-mode-only" width="120" height="72" alt="GitHub Actions" />
-  <img src="assets/toolkit/entries/jenkins-light.svg#gh-light-mode-only" width="120" height="72" alt="Jenkins" /> <img src="assets/toolkit/entries/jenkins-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Jenkins" />
+  <img src="assets/toolkit/entries/aws-light.svg#gh-light-mode-only" width="108" height="65" alt="AWS" /> <img src="assets/toolkit/entries/aws-dark.svg#gh-dark-mode-only" width="108" height="65" alt="AWS" />
+  <img src="assets/toolkit/entries/docker-light.svg#gh-light-mode-only" width="108" height="65" alt="Docker" /> <img src="assets/toolkit/entries/docker-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Docker" />
+  <img src="assets/toolkit/entries/kubernetes-light.svg#gh-light-mode-only" width="108" height="65" alt="Kubernetes" /> <img src="assets/toolkit/entries/kubernetes-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Kubernetes" />
+  <img src="assets/toolkit/entries/github-actions-light.svg#gh-light-mode-only" width="108" height="65" alt="GitHub Actions" /> <img src="assets/toolkit/entries/github-actions-dark.svg#gh-dark-mode-only" width="108" height="65" alt="GitHub Actions" />
+  <img src="assets/toolkit/entries/jenkins-light.svg#gh-light-mode-only" width="108" height="65" alt="Jenkins" /> <img src="assets/toolkit/entries/jenkins-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Jenkins" />
 </p>
 
 ### Observability, Security & Quality
 
 <p align="center">
-  <img src="assets/toolkit/entries/prometheus-light.svg#gh-light-mode-only" width="120" height="72" alt="Prometheus" /> <img src="assets/toolkit/entries/prometheus-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Prometheus" />
-  <img src="assets/toolkit/entries/grafana-light.svg#gh-light-mode-only" width="120" height="72" alt="Grafana" /> <img src="assets/toolkit/entries/grafana-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Grafana" />
-  <img src="assets/toolkit/entries/cloudwatch-light.svg#gh-light-mode-only" width="120" height="72" alt="CloudWatch" /> <img src="assets/toolkit/entries/cloudwatch-dark.svg#gh-dark-mode-only" width="120" height="72" alt="CloudWatch" />
-  <img src="assets/toolkit/entries/trivy-light.svg#gh-light-mode-only" width="120" height="72" alt="Trivy" /> <img src="assets/toolkit/entries/trivy-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Trivy" />
-  <img src="assets/toolkit/entries/vault-light.svg#gh-light-mode-only" width="120" height="72" alt="Vault" /> <img src="assets/toolkit/entries/vault-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Vault" />
-  <img src="assets/toolkit/entries/sonarqube-light.svg#gh-light-mode-only" width="120" height="72" alt="SonarQube" /> <img src="assets/toolkit/entries/sonarqube-dark.svg#gh-dark-mode-only" width="120" height="72" alt="SonarQube" />
+  <img src="assets/toolkit/entries/prometheus-light.svg#gh-light-mode-only" width="108" height="65" alt="Prometheus" /> <img src="assets/toolkit/entries/prometheus-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Prometheus" />
+  <img src="assets/toolkit/entries/grafana-light.svg#gh-light-mode-only" width="108" height="65" alt="Grafana" /> <img src="assets/toolkit/entries/grafana-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Grafana" />
+  <img src="assets/toolkit/entries/cloudwatch-light.svg#gh-light-mode-only" width="108" height="65" alt="CloudWatch" /> <img src="assets/toolkit/entries/cloudwatch-dark.svg#gh-dark-mode-only" width="108" height="65" alt="CloudWatch" />
+  <img src="assets/toolkit/entries/trivy-light.svg#gh-light-mode-only" width="108" height="65" alt="Trivy" /> <img src="assets/toolkit/entries/trivy-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Trivy" />
+  <img src="assets/toolkit/entries/vault-light.svg#gh-light-mode-only" width="108" height="65" alt="Vault" /> <img src="assets/toolkit/entries/vault-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Vault" />
+  <img src="assets/toolkit/entries/sonarqube-light.svg#gh-light-mode-only" width="108" height="65" alt="SonarQube" /> <img src="assets/toolkit/entries/sonarqube-dark.svg#gh-dark-mode-only" width="108" height="65" alt="SonarQube" />
 </p>
 
 ### AI/ML & Agentic AI
 
 <p align="center">
-  <img src="assets/toolkit/entries/numpy-light.svg#gh-light-mode-only" width="120" height="72" alt="NumPy" /> <img src="assets/toolkit/entries/numpy-dark.svg#gh-dark-mode-only" width="120" height="72" alt="NumPy" />
-  <img src="assets/toolkit/entries/pandas-light.svg#gh-light-mode-only" width="120" height="72" alt="pandas" /> <img src="assets/toolkit/entries/pandas-dark.svg#gh-dark-mode-only" width="120" height="72" alt="pandas" />
-  <img src="assets/toolkit/entries/scikit-learn-light.svg#gh-light-mode-only" width="120" height="72" alt="scikit-learn" /> <img src="assets/toolkit/entries/scikit-learn-dark.svg#gh-dark-mode-only" width="120" height="72" alt="scikit-learn" />
-  <img src="assets/toolkit/entries/pytorch-light.svg#gh-light-mode-only" width="120" height="72" alt="PyTorch" /> <img src="assets/toolkit/entries/pytorch-dark.svg#gh-dark-mode-only" width="120" height="72" alt="PyTorch" />
-  <img src="assets/toolkit/entries/hugging-face-light.svg#gh-light-mode-only" width="120" height="72" alt="Hugging Face" /> <img src="assets/toolkit/entries/hugging-face-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Hugging Face" />
-  <img src="assets/toolkit/entries/or-tools-light.svg#gh-light-mode-only" width="120" height="72" alt="OR-Tools" /> <img src="assets/toolkit/entries/or-tools-dark.svg#gh-dark-mode-only" width="120" height="72" alt="OR-Tools" />
-  <img src="assets/toolkit/entries/langchain-light.svg#gh-light-mode-only" width="120" height="72" alt="LangChain" /> <img src="assets/toolkit/entries/langchain-dark.svg#gh-dark-mode-only" width="120" height="72" alt="LangChain" />
-  <img src="assets/toolkit/entries/langgraph-light.svg#gh-light-mode-only" width="120" height="72" alt="LangGraph" /> <img src="assets/toolkit/entries/langgraph-dark.svg#gh-dark-mode-only" width="120" height="72" alt="LangGraph" />
-  <img src="assets/toolkit/entries/openai-light.svg#gh-light-mode-only" width="120" height="72" alt="OpenAI" /> <img src="assets/toolkit/entries/openai-dark.svg#gh-dark-mode-only" width="120" height="72" alt="OpenAI" />
-  <img src="assets/toolkit/entries/ollama-light.svg#gh-light-mode-only" width="120" height="72" alt="Ollama" /> <img src="assets/toolkit/entries/ollama-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Ollama" />
-  <img src="assets/toolkit/entries/mcp-light.svg#gh-light-mode-only" width="120" height="72" alt="MCP" /> <img src="assets/toolkit/entries/mcp-dark.svg#gh-dark-mode-only" width="120" height="72" alt="MCP" />
-  <img src="assets/toolkit/entries/pydantic-light.svg#gh-light-mode-only" width="120" height="72" alt="Pydantic" /> <img src="assets/toolkit/entries/pydantic-dark.svg#gh-dark-mode-only" width="120" height="72" alt="Pydantic" />
+  <img src="assets/toolkit/entries/numpy-light.svg#gh-light-mode-only" width="108" height="65" alt="NumPy" /> <img src="assets/toolkit/entries/numpy-dark.svg#gh-dark-mode-only" width="108" height="65" alt="NumPy" />
+  <img src="assets/toolkit/entries/pandas-light.svg#gh-light-mode-only" width="108" height="65" alt="pandas" /> <img src="assets/toolkit/entries/pandas-dark.svg#gh-dark-mode-only" width="108" height="65" alt="pandas" />
+  <img src="assets/toolkit/entries/scikit-learn-light.svg#gh-light-mode-only" width="108" height="65" alt="scikit-learn" /> <img src="assets/toolkit/entries/scikit-learn-dark.svg#gh-dark-mode-only" width="108" height="65" alt="scikit-learn" />
+  <img src="assets/toolkit/entries/pytorch-light.svg#gh-light-mode-only" width="108" height="65" alt="PyTorch" /> <img src="assets/toolkit/entries/pytorch-dark.svg#gh-dark-mode-only" width="108" height="65" alt="PyTorch" />
+  <img src="assets/toolkit/entries/hugging-face-light.svg#gh-light-mode-only" width="108" height="65" alt="Hugging Face" /> <img src="assets/toolkit/entries/hugging-face-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Hugging Face" />
+  <img src="assets/toolkit/entries/or-tools-light.svg#gh-light-mode-only" width="108" height="65" alt="OR-Tools" /> <img src="assets/toolkit/entries/or-tools-dark.svg#gh-dark-mode-only" width="108" height="65" alt="OR-Tools" />
+  <img src="assets/toolkit/entries/langchain-light.svg#gh-light-mode-only" width="108" height="65" alt="LangChain" /> <img src="assets/toolkit/entries/langchain-dark.svg#gh-dark-mode-only" width="108" height="65" alt="LangChain" />
+  <img src="assets/toolkit/entries/langgraph-light.svg#gh-light-mode-only" width="108" height="65" alt="LangGraph" /> <img src="assets/toolkit/entries/langgraph-dark.svg#gh-dark-mode-only" width="108" height="65" alt="LangGraph" />
+  <img src="assets/toolkit/entries/openai-light.svg#gh-light-mode-only" width="108" height="65" alt="OpenAI" /> <img src="assets/toolkit/entries/openai-dark.svg#gh-dark-mode-only" width="108" height="65" alt="OpenAI" />
+  <img src="assets/toolkit/entries/ollama-light.svg#gh-light-mode-only" width="108" height="65" alt="Ollama" /> <img src="assets/toolkit/entries/ollama-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Ollama" />
+  <img src="assets/toolkit/entries/mcp-light.svg#gh-light-mode-only" width="108" height="65" alt="MCP" /> <img src="assets/toolkit/entries/mcp-dark.svg#gh-dark-mode-only" width="108" height="65" alt="MCP" />
+  <img src="assets/toolkit/entries/pydantic-light.svg#gh-light-mode-only" width="108" height="65" alt="Pydantic" /> <img src="assets/toolkit/entries/pydantic-dark.svg#gh-dark-mode-only" width="108" height="65" alt="Pydantic" />
 </p>
 
 ### MLOps, LLMOps & Retrieval
 
 <p align="center">
-  <img src="assets/toolkit/entries/mlflow-light.svg#gh-light-mode-only" width="120" height="72" alt="MLflow" /> <img src="assets/toolkit/entries/mlflow-dark.svg#gh-dark-mode-only" width="120" height="72" alt="MLflow" />
-  <img src="assets/toolkit/entries/dvc-light.svg#gh-light-mode-only" width="120" height="72" alt="DVC" /> <img src="assets/toolkit/entries/dvc-dark.svg#gh-dark-mode-only" width="120" height="72" alt="DVC" />
-  <img src="assets/toolkit/entries/vllm-light.svg#gh-light-mode-only" width="120" height="72" alt="vLLM" /> <img src="assets/toolkit/entries/vllm-dark.svg#gh-dark-mode-only" width="120" height="72" alt="vLLM" />
-  <img src="assets/toolkit/entries/chromadb-light.svg#gh-light-mode-only" width="120" height="72" alt="ChromaDB" /> <img src="assets/toolkit/entries/chromadb-dark.svg#gh-dark-mode-only" width="120" height="72" alt="ChromaDB" />
-  <img src="assets/toolkit/entries/meta-light.svg#gh-light-mode-only" width="120" height="72" alt="FAISS" /> <img src="assets/toolkit/entries/meta-dark.svg#gh-dark-mode-only" width="120" height="72" alt="FAISS" />
+  <img src="assets/toolkit/entries/mlflow-light.svg#gh-light-mode-only" width="108" height="65" alt="MLflow" /> <img src="assets/toolkit/entries/mlflow-dark.svg#gh-dark-mode-only" width="108" height="65" alt="MLflow" />
+  <img src="assets/toolkit/entries/dvc-light.svg#gh-light-mode-only" width="108" height="65" alt="DVC" /> <img src="assets/toolkit/entries/dvc-dark.svg#gh-dark-mode-only" width="108" height="65" alt="DVC" />
+  <img src="assets/toolkit/entries/vllm-light.svg#gh-light-mode-only" width="108" height="65" alt="vLLM" /> <img src="assets/toolkit/entries/vllm-dark.svg#gh-dark-mode-only" width="108" height="65" alt="vLLM" />
+  <img src="assets/toolkit/entries/chromadb-light.svg#gh-light-mode-only" width="108" height="65" alt="ChromaDB" /> <img src="assets/toolkit/entries/chromadb-dark.svg#gh-dark-mode-only" width="108" height="65" alt="ChromaDB" />
+  <img src="assets/toolkit/entries/meta-light.svg#gh-light-mode-only" width="108" height="65" alt="FAISS" /> <img src="assets/toolkit/entries/meta-dark.svg#gh-dark-mode-only" width="108" height="65" alt="FAISS" />
 </p>
 
 ## Certifications & achievements
