@@ -94,10 +94,15 @@ A full-stack banking application with account and transfer workflows, Python-bas
 
 ## Certifications & achievements
 
-|  |  |  |
-| :--: | :--: | :--: |
-| [![AWS Cloud Practitioner](assets/credentials/aws.svg)](assets/credentials/aws_cloud_practitioner.jpg) | [![NPTEL Cloud Computing](assets/credentials/nptel.svg)](assets/credentials/cloud_computing.jpg) | [![Generative AI Learning](assets/credentials/google-genai.svg)](assets/credentials/generative_ai.jpg) |
-| [![Advisory Launchpad](assets/credentials/pwc.svg)](assets/credentials/pwc_launchpad.jpg) | [![Agentic AI Hackathon](assets/credentials/hackathon.svg)](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications) | [![Cambridge English](assets/credentials/cambridge.svg)](https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications) |
+<div align="center">
+  <a href="assets/credentials/aws_cloud_practitioner.jpg"><img src="assets/credentials/aws.svg" width="32%" alt="AWS Certified Cloud Practitioner, June 2026 to June 2029" /></a>&nbsp;
+  <a href="assets/credentials/cloud_computing.jpg"><img src="assets/credentials/nptel.svg" width="32%" alt="NPTEL Cloud Computing, Elite, 79 percent, 2026" /></a>&nbsp;
+  <a href="assets/credentials/generative_ai.jpg"><img src="assets/credentials/google-genai.svg" width="32%" alt="Google Cloud Generative AI learning pathway, 22 skill badges, 45 hours" /></a>
+  <br/><br/>
+  <a href="assets/credentials/pwc_launchpad.jpg"><img src="assets/credentials/pwc.svg" width="32%" alt="PwC Advisory Launchpad program, 2026" /></a>&nbsp;
+  <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications"><img src="assets/credentials/hackathon.svg" width="32%" alt="Agentic AI Hackathon, seventh place, VFSTR, 2026" /></a>&nbsp;
+  <a href="https://portfolio-sable-tau-b7ysjwnjns.vercel.app/#certifications"><img src="assets/credentials/cambridge.svg" width="32%" alt="Cambridge English Preliminary, CEFR B1, score 141, 2024" /></a>
+</div>
 
 ## Education
 
