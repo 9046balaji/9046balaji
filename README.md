@@ -106,10 +106,6 @@ A full-stack banking application with account and transfer workflows, Python-bas
 <table>
   <tr>
     <td align="center" width="100"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="48" alt="FastAPI" /><br/><sub><b>FastAPI</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" alt="React" /><br/><sub><b>React</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" alt="Next.js" /><br/><sub><b>Next.js</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" alt="TypeScript" /><br/><sub><b>TypeScript</b></sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" alt="Node.js" /><br/><sub><b>Node.js</b></sub></td>
     <td align="center" width="100"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" alt="PostgreSQL" /><br/><sub><b>PostgreSQL</b></sub></td>
     <td align="center" width="100"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="48" alt="Redis" /><br/><sub><b>Redis</b></sub></td>
     <td align="center" width="100"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git" /><br/><sub><b>Git</b></sub></td>
